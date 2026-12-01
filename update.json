@@ -1,6 +1,6 @@
 {
-    "sha256":  "410c781d517141ffeaf9c881f2e5f78d0131a3674337fe35b38f48720f1f5155",
-    "url":  "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1013/PetShopManager_Update_1.0.2026.1013.zip",
-    "version":  "1.0.2026.1013",
-    "notes":  "Redesign installment obligations page with compact cards, real monthly summaries, embedded payment form, Greek statuses and numeric payment fix."
+    "sha256":  "1a1bd755ce2fc68109df4ef0d7115aa9238d43df4520fab056c764a99923ab6c",
+    "url":  "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1014/PetShopManager_Update_1.0.2026.1014.zip",
+    "version":  "1.0.2026.1014",
+    "notes":  "Personal expense budget, same-entry corrections, decimal dot/comma input, private descriptions, category/month analysis and Excel export."
 }

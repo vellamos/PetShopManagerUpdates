@@ -1,6 +1,6 @@
 {
-    "sha256":  "3b78991ea11b90ed12bddb259192d917eec7205cc9593a6349f22ee39ab8dea5",
-    "url":  "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1015/PetShopManager_Update_1.0.2026.1015.zip",
-    "version":  "1.0.2026.1015",
-    "notes":  "Single product pricing window; sack and loose prices; permanent barcodes; shared scale barcode contract; guarded unit history and stock preservation."
+    "sha256":  "089a5e2be53d07e090a9e8c17077983faf6c471415a9e77ede14c6c08e0eb791",
+    "url":  "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1017/PetShopManager_Update_1.0.2026.1017.zip",
+    "version":  "1.0.2026.1017",
+    "notes":  "Preserve existing product category on open and unrelated edits; category changes require explicit user selection."
 }

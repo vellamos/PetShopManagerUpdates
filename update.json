@@ -1,6 +1,6 @@
 {
-    "sha256":  "089a5e2be53d07e090a9e8c17077983faf6c471415a9e77ede14c6c08e0eb791",
-    "url":  "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1017/PetShopManager_Update_1.0.2026.1017.zip",
-    "version":  "1.0.2026.1017",
-    "notes":  "Preserve existing product category on open and unrelated edits; category changes require explicit user selection."
+  "version": "1.0.2026.1018",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1018/PetShopManager_Update_1.0.2026.1018.zip",
+  "notes": "Νέα Αποθήκη με λίστα και καρτέλα προϊόντος, φίλτρα και μαζική οργάνωση. Excel με ανίχνευση αλλαγών και προεπισκόπηση πριν την εφαρμογή.",
+  "sha256": "fda3f64791b19bf702428691aa53876a98dcabffede51fe8cbd838e14ebc7d6e"
 }

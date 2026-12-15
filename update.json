@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1021",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1021/PetShopManager_Update_1.0.2026.1021.zip",
-  "notes": "Οι Κινήσεις εμφανίζουν μία φορά τις συνδεδεμένες πληρωμές. Η ειδοποίηση στο άνοιγμα δείχνει αυξήσεις από συγκρίσιμα τιμολόγια και θυμάται τις τιμές που ελέγχθηκαν.",
-  "sha256": "13c35476859e0435a0cee16433d6538ba092fc4eb52fd8cdd850a62aa7813d65"
+  "version": "1.0.2026.1022",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1022/PetShopManager_Update_1.0.2026.1022.zip",
+  "notes": "Ενιαία φόρμα πληρωμών από ειδοποιήσεις, δόσεις, τιμολόγια και έξοδα. Η καταχωρημένη οφειλή ενημερώνεται στο ίδιο καθολικό με μία κίνηση για τη συγκεκριμένη πληρωμή.",
+  "sha256": "3db4d7d0ac3a70047a83f399de62119239c7a70e0527282f515ad76e245b00ee"
 }

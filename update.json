@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1022",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1022/PetShopManager_Update_1.0.2026.1022.zip",
-  "notes": "Ενιαία φόρμα πληρωμών από ειδοποιήσεις, δόσεις, τιμολόγια και έξοδα. Η καταχωρημένη οφειλή ενημερώνεται στο ίδιο καθολικό με μία κίνηση για τη συγκεκριμένη πληρωμή.",
-  "sha256": "3db4d7d0ac3a70047a83f399de62119239c7a70e0527282f515ad76e245b00ee"
+  "version": "1.0.2026.1023",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1023/PetShopManager_Update_1.0.2026.1023.zip",
+  "notes": "Το μενού Αγορές έχει πέντε επιλογές. Οι καταχωρίσεις, οι αναφορές και ο προγραμματισμός έχουν ομαδοποιηθεί στο Περισσότερα.",
+  "sha256": "9a261e52e4aebbe6d7c9eaed37fa9c125f38ba4a0c7bdddd9b4e0876167c71ab"
 }

@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1019",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1019/PetShopManager_Update_1.0.2026.1019.zip",
-  "notes": "Πιο απλή λίστα προϊόντων τιμολογίων. Οι μονάδες, ο ΦΠΑ και η τιμολόγηση ανοίγουν στις λεπτομέρειες του επιλεγμένου προϊόντος.",
-  "sha256": "096e7f23061f52cb4a6eec6d1c269b46b58f08e8f4ca5168098adf51c723cf92"
+  "version": "1.0.2026.1020",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1020/PetShopManager_Update_1.0.2026.1020.zip",
+  "notes": "Κέντρο μηνυμάτων με ειδοποιήσεις τρέχοντος υπολοίπου, σημειώσεις και προπαραγγελίες. Η μερική πληρωμή ενημερώνει το ποσό και η εξόφληση αποσύρει την ειδοποίηση.",
+  "sha256": "fd4088617cf5c9693d3a16d52f8d281afd244baf92aec681c79697e208d66c95"
 }

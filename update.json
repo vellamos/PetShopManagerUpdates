@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1020",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1020/PetShopManager_Update_1.0.2026.1020.zip",
-  "notes": "Κέντρο μηνυμάτων με ειδοποιήσεις τρέχοντος υπολοίπου, σημειώσεις και προπαραγγελίες. Η μερική πληρωμή ενημερώνει το ποσό και η εξόφληση αποσύρει την ειδοποίηση.",
-  "sha256": "fd4088617cf5c9693d3a16d52f8d281afd244baf92aec681c79697e208d66c95"
+  "version": "1.0.2026.1021",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1021/PetShopManager_Update_1.0.2026.1021.zip",
+  "notes": "Οι Κινήσεις εμφανίζουν μία φορά τις συνδεδεμένες πληρωμές. Η ειδοποίηση στο άνοιγμα δείχνει αυξήσεις από συγκρίσιμα τιμολόγια και θυμάται τις τιμές που ελέγχθηκαν.",
+  "sha256": "13c35476859e0435a0cee16433d6538ba092fc4eb52fd8cdd850a62aa7813d65"
 }

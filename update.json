@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1026",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1026/PetShopManager_Update_1.0.2026.1026.zip",
-  "notes": "Νέο Quick Scanner με Απογραφή, Παραλαβή και Αναζήτηση. Επιβεβαίωση ποσοτήτων, σύνδεση ήδη καταχωρισμένων παραλαβών με παραστατικά και ενημέρωση αποθέματος στον συγχρονισμό.",
-  "sha256": "becabae9b8ecd7099df07a42e6389f5d00f7f1bd0a0a7ec5a6c1386a520b4672"
+  "version": "1.0.2026.1027",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1027/PetShopManager_Update_1.0.2026.1027.zip",
+  "notes": "Ξεχωριστή καρτέλα Απόθεμα στο Quick Scanner. Σάρωση προϊόντος, εισαγωγή τελικού υπολοίπου και αποθήκευση ενός ή πολλών προϊόντων μαζί.",
+  "sha256": "fd5dd86badb9c4635c28a2fe8e769fdd8130a72ea38c9cdb5fc0211cfd960412"
 }

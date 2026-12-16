@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1023",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1023/PetShopManager_Update_1.0.2026.1023.zip",
-  "notes": "Το μενού Αγορές έχει πέντε επιλογές. Οι καταχωρίσεις, οι αναφορές και ο προγραμματισμός έχουν ομαδοποιηθεί στο Περισσότερα.",
-  "sha256": "9a261e52e4aebbe6d7c9eaed37fa9c125f38ba4a0c7bdddd9b4e0876167c71ab"
+  "version": "1.0.2026.1024",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1024/PetShopManager_Update_1.0.2026.1024.zip",
+  "notes": "Νέα προβολή παραγγελίας με φίλτρα προμηθευτή και κατηγορίας, σύγκριση budget με τη ρευστότητα και προτάσεις από απόθεμα και ιστορικό αγορών. Τα αποθέματα χωρίς καταχώριση εμφανίζονται με παύλα.",
+  "sha256": "d6b35f981c3a9f4bb80d3eddbc62da63948e13fed02db79a21092e1fe9da5d77"
 }

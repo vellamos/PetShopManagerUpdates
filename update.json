@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1025",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1025/PetShopManager_Update_1.0.2026.1025.zip",
-  "notes": "Διορθώθηκε η διάταξη στη Νέα παραγγελία. Προστέθηκαν στον AI Σύμβουλο τοπικές αναφορές για ρευστότητα, οφειλές, απαιτήσεις, απόθεμα και ελλιπείς τιμές προϊόντων.",
-  "sha256": "11f48bb4667603afad963410ad7ba7fe1be228bdd5a4f86e10bf55b5077445a9"
+  "version": "1.0.2026.1026",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1026/PetShopManager_Update_1.0.2026.1026.zip",
+  "notes": "Νέο Quick Scanner με Απογραφή, Παραλαβή και Αναζήτηση. Επιβεβαίωση ποσοτήτων, σύνδεση ήδη καταχωρισμένων παραλαβών με παραστατικά και ενημέρωση αποθέματος στον συγχρονισμό.",
+  "sha256": "becabae9b8ecd7099df07a42e6389f5d00f7f1bd0a0a7ec5a6c1386a520b4672"
 }

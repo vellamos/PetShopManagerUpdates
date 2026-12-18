@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1027",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1027/PetShopManager_Update_1.0.2026.1027.zip",
-  "notes": "Ξεχωριστή καρτέλα Απόθεμα στο Quick Scanner. Σάρωση προϊόντος, εισαγωγή τελικού υπολοίπου και αποθήκευση ενός ή πολλών προϊόντων μαζί.",
-  "sha256": "fd5dd86badb9c4635c28a2fe8e769fdd8130a72ea38c9cdb5fc0211cfd960412"
+  "version": "1.0.2026.1028",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1028/PetShopManager_Update_1.0.2026.1028.zip",
+  "notes": "Ομαλό άνοιγμα και σύμπτυξη πλαϊνού μενού, σταθερή διάταξη σε μικρό παράθυρο, κάθετη κύλιση και εικονίδια ενοτήτων στο συμπτυγμένο μενού.",
+  "sha256": "b77c3867e89febcb9e9945078105c0c87d66ae3b3d2e27586c4531528664958c"
 }

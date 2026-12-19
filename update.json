@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1029",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1029/PetShopManager_Update_1.0.2026.1029.zip",
-  "notes": "Αναδιοργάνωση των ρυθμίσεων σε τέσσερις καρτέλες. Συγκεντρωμένες διασυνδέσεις ΑΑΔΕ/myDATA, Viva και συγχρονισμού. Ομαδοποίηση οικονομικών, αποθήκης, τιμολόγησης, βάσης και αντιγράφων ασφαλείας.",
-  "sha256": "c4aeeccbf80b2e31b8ba68484dda77b2f92eb520e5115cc0f607d1c6ec5ff962"
+  "version": "1.0.2026.1030",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1030/PetShopManager_Update_1.0.2026.1030.zip",
+  "notes": "Καρτέλες πελατών με αναζήτηση υπάρχοντος ονόματος, ενιαία χρέωση και είσπραξη, σωστή εμφάνιση υπολοίπων και παλαιό ιστορικό. Οι παλιές εγγραφές παραμένουν διαθέσιμες για έλεγχο χωρίς αυτόματη δημιουργία απαιτήσεων.",
+  "sha256": "c21679b8860df0e435b69649da8ac545ddcef8e0be0ab99885e457a064d1583d"
 }

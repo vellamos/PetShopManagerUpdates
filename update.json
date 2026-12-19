@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1030",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1030/PetShopManager_Update_1.0.2026.1030.zip",
-  "notes": "Καρτέλες πελατών με αναζήτηση υπάρχοντος ονόματος, ενιαία χρέωση και είσπραξη, σωστή εμφάνιση υπολοίπων και παλαιό ιστορικό. Οι παλιές εγγραφές παραμένουν διαθέσιμες για έλεγχο χωρίς αυτόματη δημιουργία απαιτήσεων.",
-  "sha256": "c21679b8860df0e435b69649da8ac545ddcef8e0be0ab99885e457a064d1583d"
+  "version": "1.0.2026.1032",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1032/PetShopManager_Update_1.0.2026.1032.zip",
+  "notes": "Ενιαία διαδρομή πληρωμών, συμφωνία ταμείου στη νέα οικονομική δομή και συμβατότητα με το επόμενο στάδιο καθαρισμού της παράλληλης βάσης.",
+  "sha256": "394944d2c702ea21b351bb3c1f02b1d0ea23c6255d3de916e86426f9fb83ad35"
 }

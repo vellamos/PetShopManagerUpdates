@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1028",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1028/PetShopManager_Update_1.0.2026.1028.zip",
-  "notes": "Ομαλό άνοιγμα και σύμπτυξη πλαϊνού μενού, σταθερή διάταξη σε μικρό παράθυρο, κάθετη κύλιση και εικονίδια ενοτήτων στο συμπτυγμένο μενού.",
-  "sha256": "b77c3867e89febcb9e9945078105c0c87d66ae3b3d2e27586c4531528664958c"
+  "version": "1.0.2026.1029",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1029/PetShopManager_Update_1.0.2026.1029.zip",
+  "notes": "Αναδιοργάνωση των ρυθμίσεων σε τέσσερις καρτέλες. Συγκεντρωμένες διασυνδέσεις ΑΑΔΕ/myDATA, Viva και συγχρονισμού. Ομαδοποίηση οικονομικών, αποθήκης, τιμολόγησης, βάσης και αντιγράφων ασφαλείας.",
+  "sha256": "c4aeeccbf80b2e31b8ba68484dda77b2f92eb520e5115cc0f607d1c6ec5ff962"
 }

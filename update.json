@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1032",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1032/PetShopManager_Update_1.0.2026.1032.zip",
-  "notes": "Ενιαία διαδρομή πληρωμών, συμφωνία ταμείου στη νέα οικονομική δομή και συμβατότητα με το επόμενο στάδιο καθαρισμού της παράλληλης βάσης.",
-  "sha256": "394944d2c702ea21b351bb3c1f02b1d0ea23c6255d3de916e86426f9fb83ad35"
+  "version": "1.0.2026.1033",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1033/PetShopManager_Update_1.0.2026.1033.zip",
+  "notes": "Εισαγωγή τιμοκαταλόγων Excel στον ενιαίο κατάλογο προμηθευτών, ασφαλής αντιστοίχιση και ενημέρωση χονδρικής, σωστή αναζήτηση προϊόντων στο καλάθι παραγγελιών και συμβατότητα με το στάδιο 6 της παράλληλης βάσης.",
+  "sha256": "d163349e4698edbec9b42b446eb24c3d0b48a12b15d59cec01a59e08ebf0a2f9"
 }

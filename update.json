@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2026.1041",
-  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1041/PetShopManager_Update_1.0.2026.1041.zip",
-  "notes": "Αγορές ζωοτροφών ανά είδος, προμηθευτή και ομάδα σε κιλά και τόνους. Ετικέτες αποθήκης, έλεγχος εγγραφών και εξαγωγή Excel.",
-  "sha256": "9455ed7ae97bc4538ba16e427c086c06da68681a97af725c5a1a490a1656e2fa"
+  "version": "1.0.2026.1042",
+  "url": "https://github.com/vellamos/PetShopManagerUpdates/releases/download/v1.0.2026.1042/PetShopManager_Update_1.0.2026.1042.zip",
+  "notes": "Απλό κλείσιμο ημέρας με παλιές οφειλές. Επιλογή ανά πελάτη για χρήματα που μετρήθηκαν μαζί, χωριστά ή εν μέρει. Διόρθωση υπολοίπου χωρίς νέα είσπραξη.",
+  "sha256": "96d1c14e99a5f8725caee61d03990722bff3411129eea41c58fa3a746f259c24"
 }
